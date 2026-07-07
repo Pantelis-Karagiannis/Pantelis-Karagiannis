@@ -62,7 +62,7 @@ E-commerce website developed with WordPress & WooCommerce.
 ## 📫 Connect with Me
 
 - 💼 [LinkedIn Profile](https://linkedin.com/in/pantelis-karagiannis)
-- - 📧 Email: pantekarag@gmail.com
+- 📧 Email: pantekarag@gmail.com
 
 - ---
 
